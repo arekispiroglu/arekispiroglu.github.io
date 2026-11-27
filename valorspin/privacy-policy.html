@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valorspin — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #110E17;
+      --surface: #1B1622;
+      --border: #7A5C28;
+      --gold: #F4B844;
+      --text: #F2E8D5;
+      --muted: #B6A995;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    h1, h2 { color: var(--gold); margin-top: 1.4em; }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { font-size: 1.15rem; border-bottom: 1px solid rgba(244, 184, 68, 0.22); padding-bottom: 6px; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      margin-bottom: 12px;
+    }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">OFFLINE-FIRST · ZERO PERSONAL DATA COLLECTION</div>
+    <h1>Valorspin Privacy Policy</h1>
+    <p class="meta">Effective Date: November 26, 2026 · Bundle ID: <code>com.arekispiroglu.valorspin</code></p>
+
+    <p>
+      <strong>Valorspin</strong> is designed as an offline-first tactical roguelike auto-battler.
+      We do not require account registration, and we do not collect, sell, or share your personal
+      identity (such as name, email address, phone number, or precise location).
+    </p>
+
+    <h2>1. Local Save Data &amp; Game Progress</h2>
+    <p>
+      All active runs, roster units, Crown Shards, unlocked themes, tutorial status, and language
+      preferences are stored locally on your device using atomic app-private storage (iOS Application
+      Support / UserDefaults and Android app-private <code>filesDir</code> / SharedPreferences).
+    </p>
+
+    <h2>2. Simulated Slot Mechanics (Fair Play — No Real-Money Gambling)</h2>
+    <p>
+      The 3×3 summon slot machine inside Valorspin uses exclusively in-game earned Gold and Crystals.
+      Valorspin offers zero real-money wagering, zero cash-out, and zero real-money purchases of spins,
+      gold, or randomized loot consumables.
+    </p>
+
+    <h2>3. In-App Purchases, Subscriptions &amp; Restore Purchases</h2>
+    <p>
+      Optional permanent non-consumable upgrades (<em>Royal Pass</em>, <em>Founder's Crown Bundle</em>, and
+      <em>Starter Kit Expansion</em>) and the optional auto-renewable <strong>Valor Club</strong> subscription
+      (<code>$2.99/month</code> or <code>$19.99/year</code>, each with a 7-day introductory free trial;
+      auto-renews unless canceled at least 24 hours before the end of the current billing period; manageable
+      or cancelable anytime in Apple App Store / Google Play Account Settings) are processed strictly through
+      Apple App Store (StoreKit 2) and Google Play Billing. Entitlement flags are cached locally on your
+      device so your purchases continue working even while offline.
+    </p>
+
+    <h2>4. Optional Rewarded Ads &amp; Advertising Partners</h2>
+    <p>
+      Players who have not purchased an ad-free pass may optionally choose to view a Rewarded Ad
+      (e.g., <em>Second Wind</em>, <em>Wave Draft Reroll</em>, or <em>×2 Crown Shards</em>) or view the
+      bottom banner slot when online. Forced interstitials are never shown. When live Google AdMob / UMP
+      mediation is active in store builds, advertising SDKs only receive your consent choice and standard
+      non-PII ad-delivery signals in accordance with App Tracking Transparency (ATT) on iOS and GDPR/CCPA
+      consent settings.
+    </p>
+
+    <h2>5. On-Device Crash &amp; Power Diagnostics</h2>
+    <p>
+      To improve stability and battery efficiency, Valorspin records anonymous, non-PII diagnostic
+      summaries (Apple MetricKit crash/hang counts on iOS and local uncaught-exception stack traces on
+      Android, alongside deterministic game phase/wave snapshots) locally inside app-private diagnostics
+      storage (capped at 64 KB).
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Valorspin is rated 12+ (Simulated Gambling themes, zero real-money wagering) and does not knowingly
+      collect personal information from children.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For privacy inquiries or support requests, contact:
+      <a href="mailto:support@valorspin.app">support@valorspin.app</a>
+      <!-- Replace with live developer support domain before production submission -->
+    </p>
+  </main>
+</body>
+</html>

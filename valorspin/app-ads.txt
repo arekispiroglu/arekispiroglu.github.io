@@ -1,0 +1,3 @@
+# Replace pub-0000000000000000 with your verified Google AdMob Publisher ID before production release.
+# Host this file at https://<your-developer-domain>/app-ads.txt and link the domain in App Store Connect & Play Console.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
