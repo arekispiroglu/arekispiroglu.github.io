@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pippaville — English Learning Adventure for Kids</title>
+  <style>
+    :root {
+      --bg: #fffaf2;
+      --card: #ffffff;
+      --ink: #3b2a2c;
+      --muted: #6c5957;
+      --accent: #f38018;
+      --accent-dark: #d86507;
+      --green: #2c9e58;
+      --border: #f0e3d1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #e4f4ff 0%, var(--bg) 42%, #f4f9ea 100%);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 44px 20px 64px; }
+    .hero {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 28px;
+      padding: 36px 32px;
+      box-shadow: 0 14px 36px rgba(59, 42, 44, 0.08);
+      text-align: center;
+    }
+    .pill {
+      display: inline-block;
+      background: #e9f7ee;
+      color: var(--green);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 10px; font-size: 36px; letter-spacing: -0.02em; }
+    .subtitle { margin: 0 auto 26px; max-width: 580px; color: var(--muted); font-size: 17px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 999px;
+      transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(180deg, #ff9624 0%, var(--accent) 100%);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(243, 128, 24, 0.28);
+    }
+    .btn-secondary {
+      background: #fff5e8;
+      color: var(--ink);
+      border: 1.5px solid #f0cfa4;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 18px; color: var(--ink); }
+    .card p { margin: 0; font-size: 14.5px; color: var(--muted); }
+    footer { text-align: center; margin-top: 32px; font-size: 13.5px; color: var(--muted); }
+    footer a { color: var(--accent-dark); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="pill">iOS 17+ &bull; Apple Kids Category &bull; 100% Ad-Free &amp; Offline</div>
+      <h1>Pippaville</h1>
+      <p class="subtitle">
+        A cozy, interactive storybook English vocabulary world for children ages 3–7.
+        Explore 8 illustrated town zones with Pip &amp; Mia, hear native guidance in 6 languages, and play joyful mini-games.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="./privacy-policy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="./terms.html">Terms of Use</a>
+        <a class="btn btn-secondary" href="./support.html">Parent Support &amp; FAQ</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Safe for Kids</h2>
+        <p>Zero ads, zero tracking, zero third-party SDKs. All purchases, parent settings, and external links sit behind a Parental Gate.</p>
+      </div>
+      <div class="card">
+        <h2>6 Native Guide Languages</h2>
+        <p>Pip &amp; Mia guide your child in English, Turkish, Spanish, German, French, or Portuguese while teaching clear spoken English vocabulary.</p>
+      </div>
+      <div class="card">
+        <h2>Family-Friendly</h2>
+        <p>Up to 4 local child profiles, offline play anywhere, optional private iCloud &amp; Game Center sync, and Apple Family Sharing support.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        &copy; 2026 Pippaville &nbsp;&bull;&nbsp;
+        <a href="./privacy-policy.html">Privacy Policy</a> &nbsp;&bull;&nbsp;
+        <a href="./terms.html">Terms of Use</a> &nbsp;&bull;&nbsp;
+        <a href="./support.html">Support</a> &nbsp;&bull;&nbsp;
+        <a href="mailto:arekispiroglu@gmail.com">arekispiroglu@gmail.com</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
