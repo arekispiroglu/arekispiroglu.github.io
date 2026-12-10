@@ -49,9 +49,9 @@
 </head>
 <body>
   <main>
-    <div class="badge">OFFLINE-FIRST · ZERO PERSONAL DATA COLLECTION</div>
+    <div class="badge">OFFLINE-FIRST · NO ACCOUNT REQUIRED</div>
     <h1>Valorspin Privacy Policy</h1>
-    <p class="meta">Effective Date: November 26, 2026 · Bundle ID: <code>com.arekispiroglu.valorspin</code></p>
+    <p class="meta">Effective Date: December 10, 2026 · Bundle ID: <code>com.arekispiroglu.valorspin</code></p>
 
     <p>
       <strong>Valorspin</strong> is designed as an offline-first tactical roguelike auto-battler.
@@ -63,7 +63,10 @@
     <p>
       All active runs, roster units, Crown Shards, unlocked themes, tutorial status, and language
       preferences are stored locally on your device using atomic app-private storage (iOS Application
-      Support / UserDefaults and Android app-private <code>filesDir</code> / SharedPreferences).
+      Support / UserDefaults and Android app-private <code>filesDir</code> / SharedPreferences). When you
+      optionally choose to sign in with Apple Game Center (iOS) or Google Play Games Services (Android), your
+      progress payload is backed up in your personal Apple iCloud Key-Value Store or Google Play Games Snapshots,
+      and your achievements/high scores sync with Apple Game Center or Google Play Games.
     </p>
 
     <h2>2. Simulated Slot Mechanics (Fair Play — No Real-Money Gambling)</h2>
@@ -75,23 +78,32 @@
 
     <h2>3. In-App Purchases, Subscriptions &amp; Restore Purchases</h2>
     <p>
-      Optional permanent non-consumable upgrades (<em>Royal Pass</em>, <em>Founder's Crown Bundle</em>, and
-      <em>Starter Kit Expansion</em>) and the optional auto-renewable <strong>Valor Club</strong> subscription
-      (<code>$2.99/month</code> or <code>$19.99/year</code>, each with a 7-day introductory free trial;
-      auto-renews unless canceled at least 24 hours before the end of the current billing period; manageable
-      or cancelable anytime in Apple App Store / Google Play Account Settings) are processed strictly through
-      Apple App Store (StoreKit 2) and Google Play Billing. Entitlement flags are cached locally on your
-      device so your purchases continue working even while offline.
+      Optional permanent non-consumable upgrades (<em>Starter Kit Expansion</em> at <code>$1.99</code>,
+      <em>Royal Pass</em> at <code>$2.99</code>, and <em>Founder's Crown Bundle</em> at <code>$4.99</code>)
+      and the optional auto-renewable <strong>Valor Club</strong> subscription (<code>$1.49/month</code> or
+      <code>$9.99/year</code> — Save 44%, each eligible for a 7-day introductory free trial; auto-renews
+      unless canceled at least 24 hours before the end of the current billing period; manageable or cancelable
+      anytime in Apple App Store / Google Play Account Settings) are processed strictly through Apple App Store
+      (StoreKit 2) and Google Play Billing. Entitlement flags are cached locally on your device so your
+      purchases continue working even while offline.
     </p>
 
-    <h2>4. Optional Rewarded Ads &amp; Advertising Partners</h2>
+    <h2>4. Optional Rewarded Ads, Periodic Interstitials &amp; Advertising Partners</h2>
     <p>
       Players who have not purchased an ad-free pass may optionally choose to view a Rewarded Ad
-      (e.g., <em>Second Wind</em>, <em>Wave Draft Reroll</em>, or <em>×2 Crown Shards</em>) or view the
-      bottom banner slot when online. Forced interstitials are never shown. When live Google AdMob / UMP
-      mediation is active in store builds, advertising SDKs only receive your consent choice and standard
-      non-PII ad-delivery signals in accordance with App Tracking Transparency (ATT) on iOS and GDPR/CCPA
-      consent settings.
+      (e.g., <em>Second Wind</em>, <em>Wave Draft Reroll</em>, or <em>×2 Crown Shards</em>), view the
+      bottom banner slot when online, and encounter cooldown-gated periodic Interstitial Ads after clearing
+      a Boss wave or ending a run (enforced with a minimum 180-second cooldown, and never shown during the
+      tutorial, when offline, or to <em>Royal Pass</em>, <em>Founder's Crown Bundle</em>, or <em>Valor Club</em>
+      owners). When Google AdMob and Google User Messaging Platform (UMP) are active in store builds, those
+      third-party advertising SDKs may collect Device ID (advertising identifier when permitted by iOS App
+      Tracking Transparency or Android Advertising ID settings), Advertising Data, Coarse Location (derived
+      from IP address), Product Interaction (ad impressions/taps), and Crash, Performance, and Diagnostic Data
+      strictly for ad delivery, measurement, fraud prevention, and consent management in accordance with ATT
+      on iOS and GDPR/CCPA consent settings. Learn more about how Google processes partner app data at
+      <a href="https://policies.google.com/technologies/partner-sites">Google Partner Sites Policy</a>. You can
+      update your regional privacy choices anytime in <strong>Settings → Privacy Options</strong> where
+      applicable, or remove all ads permanently via Royal Pass, Founder's Crown Bundle, or Valor Club.
     </p>
 
     <h2>5. On-Device Crash &amp; Power Diagnostics</h2>
@@ -102,17 +114,26 @@
       storage (capped at 64 KB).
     </p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      Valorspin does not operate developer-hosted user accounts or personal data servers. You can delete all
+      locally stored game progress and diagnostics at any time by uninstalling Valorspin (or clearing app
+      storage on Android). Optional cloud backups can be deleted directly through your Apple iCloud / Game
+      Center settings (iOS) or Google Play Games profile settings (Android).
+    </p>
+
+    <h2>7. Children's Privacy</h2>
     <p>
       Valorspin is rated 12+ (Simulated Gambling themes, zero real-money wagering) and does not knowingly
       collect personal information from children.
     </p>
 
-    <h2>7. Contact</h2>
+    <h2>8. Contact</h2>
     <p>
-      For privacy inquiries or support requests, contact:
-      <a href="mailto:support@valorspin.app">support@valorspin.app</a>
-      <!-- Replace with live developer support domain before production submission -->
+      For privacy inquiries, data deletion questions, or support requests, contact:
+      <a href="mailto:arekispiroglu@gmail.com">arekispiroglu@gmail.com</a>
+      or open an issue via <a href="https://github.com/arekispiroglu/valorspin/issues">GitHub Support</a>
+      / our <a href="support.html">Support &amp; FAQ page</a>.
     </p>
   </main>
 </body>
