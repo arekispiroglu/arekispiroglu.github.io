@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join Squad — Blipsy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: Canvas;
+      color: CanvasText;
+      padding: 24px;
+      text-align: center;
+    }
+    .card {
+      max-width: 380px;
+      width: 100%;
+      border: 1px solid rgba(128,128,128,.25);
+      border-radius: 20px;
+      padding: 28px 22px;
+    }
+    .code {
+      display: inline-block;
+      margin: 12px 0 20px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font: 700 22px ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.16em;
+      background: rgba(10,132,255,.12);
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      margin-top: 10px;
+      padding: 13px 16px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      background: #0A84FF;
+      color: #fff;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: CanvasText;
+      border: 1px solid rgba(128,128,128,.35);
+    }
+    p { opacity: .75; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Blipsy</h1>
+    <p>Opening your squad invite…</p>
+    <div id="codeBox" class="code" hidden></div>
+    <a id="openApp" class="btn" href="com.arekispiroglu.blipsy://join">Open in Blipsy</a>
+    <a id="iosStore" class="btn secondary" href="https://apps.apple.com/app/id6849297247">Download on the App Store</a>
+    <a id="androidStore" class="btn secondary" href="https://play.google.com/store/apps/details?id=com.arekispiroglu.blipsy">Get it on Google Play</a>
+  </main>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const rawCode = (params.get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
+      const deepLink = rawCode
+        ? "com.arekispiroglu.blipsy://join?code=" + encodeURIComponent(rawCode)
+        : "com.arekispiroglu.blipsy://join";
+
+      const openBtn = document.getElementById("openApp");
+      openBtn.href = deepLink;
+      if (rawCode) {
+        const box = document.getElementById("codeBox");
+        box.textContent = rawCode;
+        box.hidden = false;
+      }
+
+      const ua = navigator.userAgent || "";
+      const isIOS = /iPhone|iPad|iPod/i.test(ua);
+      const isAndroid = /Android/i.test(ua);
+      const storeUrl = isIOS
+        ? "https://apps.apple.com/app/id6849297247"
+        : isAndroid
+          ? "https://play.google.com/store/apps/details?id=com.arekispiroglu.blipsy"
+          : null;
+
+      // Try opening Blipsy directly; if still visible after a short delay, send to Store.
+      window.location.href = deepLink;
+      if (storeUrl) {
+        let didHide = false;
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) didHide = true;
+        });
+        setTimeout(function () {
+          if (!didHide) window.location.replace(storeUrl);
+        }, 1200);
+      }
+    })();
+  </script>
+</body>
+</html>
