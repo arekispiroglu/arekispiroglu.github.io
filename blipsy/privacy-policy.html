@@ -47,65 +47,58 @@
     <a href="./support.html">Support</a>
   </nav>
 
+  <section lang="en">
   <h1>Blipsy Privacy Policy</h1>
-  <p class="badge">iOS &amp; Android &bull; Ad-free &bull; Zero Tracking</p>
-  <p class="meta"><strong>Effective Date:</strong> December 2026 &nbsp;|&nbsp; <strong>App ID:</strong> <code>com.arekispiroglu.blipsy</code> &nbsp;|&nbsp; <strong>Version:</strong> v1.0</p>
-
-  <h2>1. Data Minimization Principle</h2>
-  <p>Blipsy is a minimalist live-status widget app for small private friend groups (max 8 members). We collect only the minimum data strictly required to authenticate your account, sync your squad's statuses, and deliver push/widget updates.</p>
-
-  <h2>2. Data We Collect</h2>
+  <p class="meta"><strong>Effective date:</strong> December 2026 &nbsp;|&nbsp; <strong>App ID:</strong> <code>com.arekispiroglu.blipsy</code></p>
+  <h2>1. What Blipsy does and who can see your information</h2>
+  <p>Blipsy provides invite-only groups (Squads), short status updates and personal and shared tools. There is no public social feed, advertising or cross-app tracking for advertising. Your profile and content are visible only within authorized group or account scope, subject to sharing settings and blocking.</p>
+  <h2>2. Information processed</h2>
   <ul>
-    <li><strong>Account Identity:</strong> Sign in with Apple or Google user identifier, chosen display name, avatar emoji, color token, and IANA timezone (used only to respect your quiet hours).</li>
-    <li><strong>Squad &amp; Status Content:</strong> Squad membership, short status updates (preset + emoji + up to 40 characters), reactions, pinned events, optional profile photo / compressed mini status photo (if chosen by you), optional 5-second voice blip audio (Pro-only, if recorded by you), and instant blip requests.</li>
-    <li><strong>Device Battery Indicator (Optional):</strong> Your current battery percentage (0–100%) may be shared silently with your private squad so friends can see a calm low-battery ring in the app and widgets. Battery levels older than 6 hours are never displayed as live, and sharing can be disabled via <code>share_battery</code>.</li>
-    <li><strong>Email Address:</strong> Used only when you choose passwordless Magic Link sign-in.</li>
-    <li><strong>Subscription Status:</strong> Non-financial subscription tier/transaction identifiers verified server-side via Apple App Store or Google Play to unlock Pro/Team features.</li>
-    <li><strong>Device Push Tokens:</strong> APNs / WidgetKit push tokens (iOS) or FCM tokens (Android) solely to deliver notifications and widget updates.</li>
-    <li><strong>Safety Reports:</strong> If you report another user, we store the report reason and optional note to review abuse.</li>
-    <li><strong>Crash Diagnostics:</strong> Anonymized crash reports (Firebase Crashlytics) strictly to diagnose app crashes. We do <strong>not</strong> use ad networks or behavioral analytics/tracking SDKs.</li>
+    <li><strong>Account and profile:</strong> an account identifier, email address used or provided during Apple, Google or email sign-in (including an Apple relay address if selected), display name, optional avatar/emoji and image, and account/session information. We use these for authentication, account recovery, profile setup, security and deletion.</li>
+    <li><strong>Squad content and interactions:</strong> membership, roles, names and invite information; status emoji/text and chosen expiry; optional profile and status photos and short voice clips if you choose to post them; reactions, notes, pinned events, direct requests, replies and delivery/read state. We process the information necessary to provide authorized group experiences and deliver requested interactions.</li>
+    <li><strong>Personal Mini Trackers:</strong> your personal journal (such as water, coffee, sleep and custom counters) is stored in protected, account-scoped storage on your device. It is not uploaded to the Squad Goals service. A widget may receive only the local summary you choose; no personal journal history is shared with Squad members. You can delete personal tracker entries/history through the personal tracker settings. Account deletion in the app also removes the deleted account's local journal. If the account is deleted outside the app, local files on that device cannot be erased remotely; delete the app's local data or contact us for guidance.</li>
+    <li><strong>Squad Goals (optional shared progress):</strong> a group leader can create a daily or weekly goal with a title, emoji, unit, target and time zone. Joining is separate from membership and entirely optional. If you choose a shared wellness or fitness goal (for example, hydration or walking), the goal label and the contribution you enter may describe related activity; no personal journal, HealthKit or motion sensor history is imported. If you join, the service stores your consent state, your own goal progress, the goal period, and technical operation identifiers/timestamps required for permission checks, retries and corrections. Other authorized, participating members see only the visible total to which they are entitled, not your personal Mini Tracker history, raw contribution timestamps or a per-person activity log. Totals may differ because of consent timing, group membership changes and blocking. Leaving a goal, leaving the Squad or blocking changes visibility; past consent does not automatically resume.</li>
+    <li><strong>Notification inbox and device information:</strong> we store addressed interaction events such as a reaction, wave, signal or update request, and read state for the recipient's notification inbox. Device IDs/push tokens (APNs/FCM), a widget/device-key hash where applicable, app version, locale, time zone and notification preferences support secure delivery, widget updates and quiet hours. Status-only sync ordinarily refreshes widgets silently. Device notifications depend on OS permission, preferences, service availability and quiet hours.</li>
+    <li><strong>Battery sharing:</strong> if enabled in Settings, Blipsy samples battery level and sends it to the service, which stores a low/medium/high bucket instead of an exact percentage for display. Levels older than six hours are not shown as live. Disabling sharing clears the stored reading and prevents subsequent updates while disabled. You can change the setting at any time.</li>
+    <li><strong>Purchases:</strong> we process store subscription identifiers and entitlement status to verify access to Pro. Payment information itself is managed by Apple or Google.</li>
+    <li><strong>Safety and diagnostics:</strong> reports may include the reported account/interaction, a reason and optional note. We use reports to review abuse and enforce community rules. Crash and service diagnostics, including third-party crash/installation diagnostics if enabled, help diagnose stability and delivery issues.</li>
   </ul>
-
-  <h2>3. Data We Do Not Collect</h2>
-  <p>Blipsy does <strong>not</strong> request or collect your location, address book/contacts, or cross-app advertising identifiers. Photos are accessed only if you explicitly choose a profile photo or optional mini status photo, and the microphone is accessed only when you explicitly record an optional 5-second Pro voice blip. We never sell or rent your data.</p>
-
-  <h2>4. Retention &amp; Automatic Deletion</h2>
-  <ul>
-    <li>Status updates fade on your device after 6 hours; Who's free? signals expire after 2 hours.</li>
-    <li>Optional mini status photos and 5-second voice blip audio files are automatically deleted from cloud storage after 6 hours.</li>
-    <li>Expired status and signal records are automatically purged from our database after 7 days.</li>
-    <li>Invalid device push tokens are deleted immediately when rejected by Apple APNs or Google FCM.</li>
-  </ul>
-
-  <h2>5. In-App Account Deletion &amp; Your Controls</h2>
-  <p>You can permanently delete your account at any time directly inside the app via <strong>Settings &rarr; Delete account</strong>. Deletion permanently removes your profile, device tokens, and blips, revokes your Sign in with Apple authorization token when applicable, and automatically transfers squad ownership to the next oldest squad member. You may also leave a squad, block any user, or report abusive content at any time.</p>
-
-  <h2>6. Contact</h2>
-  <p>Questions or privacy requests? Email <a href="mailto:arekispiroglu@gmail.com">arekispiroglu@gmail.com</a>.</p>
+  <p>We do not request your address book, continuous location or advertising identifier for this service. We do not sell or rent your personal data. We use Supabase for account authentication, backend and storage, Apple and Google for identity, subscriptions and notification infrastructure, and Firebase diagnostics where configured. Those providers process information needed for their service. We do not use cross-app tracking for advertising.</p>
+  <p>We use aggregate service metrics, such as daily active status posters and Squad activity counts, to understand and improve the service. We do not use these metrics for advertising tracking.</p>
+  <h2>3. Retention and controls</h2>
+  <p>Statuses are shown for the selected period (normally two hours; other durations are available). They are no longer active at expiry. Server cleanup removes expired status/signal records after the applicable retention period (scheduled cleanup after seven days following expiry). Expired optional status photo/short voice objects are removed by scheduled cleanup after their storage lifetime (currently six hours; processing is periodic). A notification inbox event is available for up to seven days while the recipient is still authorized. Invalid delivery tokens are removed as appropriate.</p>
+  <p>Goal contributions remain stored separately to operate the active goal, support authorized corrections and preserve period/consent semantics. On leaving, a contribution stops being visible through the shared goal; prior consent is not resurrected. Archived goals are not returned to members. On deleting a creator account, the service archives the authored goal and erases its authored title, emoji, unit and other creator-chosen goal metadata; the deleted user's own consent, contribution and operation records are removed. Other participants' records, if any, remain in the hidden archive; their unrelated goals are untouched. There is currently no fixed automated deletion interval for goal records. Technical goal data is retained while needed for the feature and account deletion removes the user's associated contribution records. Contact support for a deletion or privacy request.</p>
+  <h2>4. Account deletion and support</h2>
+  <p>Use Settings → Delete account to request permanent deletion. It deletes your profile, personal account-associated content, own goal contributions/participation, device tokens and uploaded media in the account deletion flow; ownership is transferred if an otherwise surviving Squad needs a leader. Your account-specific local personal journal is removed when deleting within the app. If automatic Sign in with Apple token revocation cannot be confirmed, the deletion still goes ahead. To revoke remaining Apple authorization manually, open Apple Account settings → Sign in with Apple → Blipsy → Stop Using Sign in with Apple. Account deletion does not automatically cancel an App Store or Google Play subscription; manage or cancel it from your store account. We may retain only information required by law or necessary for documented security obligations; contact us for details.</p>
+  <p>You may block/report members, leave a Squad, stop sharing battery or participation in a goal, and manage notification settings. For privacy requests or reports: <a href="mailto:arekispiroglu@gmail.com">arekispiroglu@gmail.com</a>.</p>
+  </section>
 
   <hr />
 
-  <h1>Blipsy — Gizlilik Politikası (TR)</h1>
-  <p class="meta"><strong>Yürürlük Tarihi:</strong> Aralık 2026 &nbsp;|&nbsp; <strong>Uygulama Kimliği:</strong> <code>com.arekispiroglu.blipsy</code></p>
-
-  <h2>1. Minimum Veri İlkesi</h2>
-  <p>Blipsy, en fazla 8 kişilik kapalı arkadaş grupları için tasarlanmış reklamsız bir canlı durum widget uygulamasıdır. Yalnızca hizmetin çalışması için zorunlu olan en az veriyi işleriz.</p>
-
-  <h2>2. Toplanan Veriler</h2>
+  <section lang="tr">
+  <h1>Blipsy Gizlilik Politikası</h1>
+  <p class="meta"><strong>Yürürlük tarihi:</strong> Aralık 2026 &nbsp;|&nbsp; <strong>Uygulama:</strong> <code>com.arekispiroglu.blipsy</code></p>
+  <h2>1. Blipsy nasıl çalışır, bilgileri kim görür?</h2>
+  <p>Blipsy davetle katılınan özel ekipler (Squad), kısa durum paylaşımları, kişisel ve ortak araçlar sunar. Herkese açık sosyal medya akışı, reklam ve reklam amacıyla uygulamalar arası takip yoktur. Profil ve içerikler yalnızca yetkili hesap/ekip kapsamında, paylaşım ve engelleme ayarlarına uygun şekilde görünür.</p>
+  <h2>2. İşlenen bilgiler</h2>
   <ul>
-    <li><strong>Hesap Bilgileri:</strong> Apple veya Google ile giriş kimliği, görünen ad, seçtiğin avatar emojisi, renk token'ı ve saat dilimi (yalnızca sessiz saatler için).</li>
-    <li><strong>Grup &amp; Durum İçerikleri:</strong> Ekip üyeliği, hazır mod + emoji + en fazla 40 karakterlik durum metni, tepkiler, pinli etkinlikler, isteğe bağlı profil/mini durum fotoğrafı (yalnızca sen seçersen), isteğe bağlı 5 saniyelik sesli blip kaydı (yalnızca Pro kullanıcı kaydederse) ve anlık blip istekleri.</li>
-    <li><strong>Cihaz Pil Göstergesi (İsteğe Bağlı):</strong> Özel ekibinin uygulama ve widget'larda sakin düşük pil halkasını görebilmesi için pil yüzdesi (0–100) sessizce paylaşılabilir; 6 saatten eski değerler canlı olarak gösterilmez.</li>
-    <li><strong>E-posta Adresi:</strong> Yalnızca şifresiz Magic Link ile giriş yaptığında kullanılır.</li>
-    <li><strong>Abonelik Durumu:</strong> Pro/Team özelliklerini açmak için Apple App Store / Google Play üzerinden sunucuda doğrulanan abonelik seviyesi bilgisi.</li>
-    <li><strong>Bildirim Belirteçleri:</strong> Yalnızca bildirim ve widget güncellemesi iletmek için APNs / FCM token'ları.</li>
-    <li><strong>Çökme Raporları:</strong> Yalnızca uygulama kararlılığı için anonim çökme kayıtları (reklam veya davranışsal takip SDK'sı yoktur).</li>
+    <li><strong>Hesap ve profil:</strong> Apple, Google veya e-posta ile giriş sırasında kullanılan/sağlanan e-posta adresi (seçildiğinde Apple yönlendirme adresi dahil), hesap kimliği, görünen ad, isteğe bağlı avatar/emoji ve görsel, oturum bilgileri. Kimlik doğrulama, hesap güvenliği, profil oluşturma ve silme için kullanılır.</li>
+    <li><strong>Ekip ve etkileşimler:</strong> üyelik, roller, ekip adları ve davet bilgileri; durum emojisi/metni ve seçilen bitiş süresi; sen seçersen profil/durum fotoğrafı veya kısa ses kaydı; tepkiler, notlar, pinli etkinlikler, doğrudan istekler, yanıtlar ve iletim/okunma durumu. Yetkili ekip deneyimi ve talep edilen etkileşimler için gerekli bilgiler işlenir.</li>
+    <li><strong>Kişisel Mini Takipçiler:</strong> kişisel günlük (su, kahve, uyku ve özel sayaç gibi) cihazda, hesaba bağlı korumalı depolamada saklanır. Squad Hedefleri hizmetine yüklenmez. Widget yalnızca seçtiğin yerel özeti alabilir; kişisel günlük geçmişi ekip üyeleriyle paylaşılmaz. Kişisel kayıtları/ geçmişi takipçi ayarlarından silebilirsin. Uygulama içinde hesap silme, o hesabın yerel günlüğünü de kaldırır. Uygulamadan bağımsız hesap silmede cihazındaki dosyalar uzaktan silinemez; uygulama verilerini sil veya destekle iletişim kur.</li>
+    <li><strong>Squad Hedefleri (isteğe bağlı ortak ilerleme):</strong> ekip lideri ad, emoji, birim, hedef toplamı ve saat dilimiyle günlük/haftalık hedef oluşturabilir. Katılım ekip üyeliğinden ayrı ve tamamen isteğe bağlıdır. Su içme veya yürüme gibi bir ortak sağlıklı yaşam veya egzersiz hedefini seçersen hedef adı ve girdiğin katkı ilgili aktiviteyi ifade edebilir; kişisel günlük, HealthKit veya hareket sensörü geçmişi aktarılmaz. Katılırsan hizmet onay durumunu, kendi hedef ilerlemeni, hedef dönemini ve izin kontrolü/tekrarlı istek/düzeltme için gerekli teknik işlem kimlikleri ile zaman damgalarını saklar. Diğer yetkili, katılan üyeler yalnızca görme izni olan katkıların toplamını görür; kişisel Mini Takipçi geçmişini, ham katkı zamanlarını veya kişi bazlı etkinlik günlüğünü görmez. Onay zamanı, ekip üyeliği ve engelleme nedeniyle görünen toplam farklı olabilir. Hedeften veya ekipten ayrılma ve engelleme görünürlüğü etkiler; eski izin kendiliğinden geri açılmaz.</li>
+    <li><strong>Bildirim kutusu ve cihaz bilgileri:</strong> tepki, el sallama, soru/çağrı, güncelleme isteği gibi alıcıya yönelik etkileşimleri ve okunma durumunu bildirim kutusu için saklarız. Cihaz kimlikleri/bildirim token'ları (APNs/FCM), gerektiğinde widget/cihaz anahtar özeti, uygulama sürümü, dil, saat dilimi ve bildirim tercihleri güvenli iletim, widget güncelleme ve sessiz saatler için kullanılır. Sıradan durum güncellemeleri genellikle widget'ı sessizce yeniler. Cihaz bildirimi işletim sistemi izni, tercihler, hizmet erişimi ve sessiz saatlere bağlıdır.</li>
+    <li><strong>Pil paylaşımı:</strong> Ayarlar'da açıksa Blipsy pil değerini örnekleyip hizmete gönderir; hizmet ekrana tam yüzde yerine düşük/orta/yüksek pil kademesi saklar. Altı saatten eski değer canlı gösterilmez. Paylaşımı kapatmak saklanan değeri temizler ve kapalıyken yeni değer güncellemelerini engeller. Ayarı istediğin zaman değiştirebilirsin.</li>
+    <li><strong>Satın almalar:</strong> Pro erişimini doğrulamak için mağaza abonelik kimlikleri ve hak durumu işlenir. Ödeme bilgilerinin kendisi Apple veya Google tarafından yönetilir.</li>
+    <li><strong>Güvenlik ve teşhis:</strong> raporlarda bildirilen hesap/etkileşim, rapor sebebi ve isteğe bağlı not bulunabilir. Kötüye kullanımı incelemek ve topluluk kurallarını uygulamak için kullanılır. Yapılandırıldığı durumlarda üçüncü taraf çökme/kurulum teşhisleri dahil çökme ve hizmet kayıtları kararlılık ve iletim sorunlarını incelemeye yardımcı olur.</li>
   </ul>
-
-  <h2>3. Toplamadığımız Veriler</h2>
-  <p>Konum, rehber ve reklam kimlikleri istenmez ve toplanmaz. Fotoğraf galerisine yalnızca sen profil/mini durum fotoğrafı seçtiğinde, mikrofona ise yalnızca sen isteğe bağlı 5 saniyelik Pro sesli blip kaydettiğinde erişilir. Verilerin üçüncü taraflara satılmaz.</p>
-
-  <h2>4. Saklama Süresi &amp; Hesap Silme</h2>
-  <p>İsteğe bağlı mini durum fotoğrafları ve 5 saniyelik sesli blip dosyaları 6 saat sonra bulut depolamadan otomatik silinir. Süresi dolmuş durum ve çağrılar 7 gün sonra veritabanından otomatik silinir. İstediğin zaman uygulama içi <strong>Ayarlar &rarr; Hesabımı sil</strong> adımından hesabını ve tüm verilerini kalıcı olarak silebilirsin (Sign in with Apple token iptali dahildir). İletişim: <a href="mailto:arekispiroglu@gmail.com">arekispiroglu@gmail.com</a>.</p>
+  <p>Rehberini, sürekli konumunu veya reklam kimliğini bu hizmet için istemeyiz. Kişisel verilerini satmaz veya kiralamayız. Hesap doğrulama, backend ve depolama için Supabase; kimlik, abonelik ve bildirim altyapısı için Apple/Google; yapılandırıldığında teşhis için Firebase kullanılır. Sağlayıcılar hizmetleri için gereken bilgileri işler. Reklam hedeflemesi için uygulamalar arası takip yapmayız.</p>
+  <p>Hizmeti anlamak ve geliştirmek için günlük aktif durum paylaşan kişi sayısı ve Squad etkinlik sayıları gibi toplu hizmet metriklerinden yararlanırız. Bu metrikleri reklam takibi için kullanmayız.</p>
+  <h2>3. Saklama ve kontroller</h2>
+  <p>Durum seçilen süre boyunca gösterilir (normalde iki saat; başka süreler de seçilebilir). Süre dolunca aktif görünmez. Süresi dolmuş durum/çağrı kayıtları bitişten sonraki yedi günlük saklama süresinin ardından planlı temizlikle kaldırılır. İsteğe bağlı durum fotoğrafı/kısa ses dosyaları mevcut altı saatlik depolama süresi sonrası planlı temizlikle kaldırılır; temizlik aralıklıdır. Bildirim kutusu olayı, alıcı halen yetkiliyse yedi güne kadar görünür. Geçersiz iletim token'ları uygun zamanda kaldırılır.</p>
+  <p>Hedef katkıları, aktif hedefi çalıştırmak, yetkili düzeltme ve dönem/onay kurallarını sağlamak için ayrı saklanır. Hedeften ayrılınca katkın ortak hedefte görünmez; önceki izin kendiliğinden canlanmaz. Arşivlenmiş hedefler üyelere döndürülmez. Oluşturan hesap silindiğinde hizmet hedefi arşivler, onun yazdığı ad/emoji/birim ve seçtiği diğer hedef bilgilerini siler; silinen kişinin onay, katkı ve işlem kayıtlarını kaldırır. Diğer katılımcı kayıtları varsa görünmeyen arşivde kalır; ilgisiz hedefleri değişmez. Hedef kayıtları için şu anda sabit bir otomatik silme aralığı yoktur. Teknik hedef verileri özellik için gerekli olduğu sürece tutulur; hesap silmede kişinin katkı kayıtları kaldırılır. Silme/gizlilik talepleri için destekle iletişime geçebilirsin.</p>
+  <h2>4. Hesap silme ve destek</h2>
+  <p>Ayarlar → Hesabımı sil adımından kalıcı silme isteğinde bulunabilirsin. Hesap silme akışı profilini, hesabına ait kişisel içeriklerini, kendi hedef katkı/katılım kayıtlarını, cihaz token'larını ve yüklenen medya dosyalarını siler; ekibin kaldığı durumlarda sahiplik devredilir. Uygulama içinden silmede hesaba ait yerel kişisel günlük kaldırılır. Apple ile giriş yetkisinin otomatik iptali teyit edilemezse hesap silme işlemi yine tamamlanır. Kalan Apple yetkisini manuel kaldırmak için Apple Hesabı ayarları → Apple ile Giriş Yap → Blipsy → Apple ile Girişi Kullanmayı Durdur adımlarını kullan. Hesap silmek mağaza aboneliğini kendiliğinden iptal etmez; mağaza hesabından yönet/iptal et. Yasal zorunluluk veya belgelenmiş güvenlik gereksinimi nedeniyle saklanması gereken sınırlı bilgiler olabilir; ayrıntı için bizimle iletişime geç.</p>
+  <p>Üyeleri engelleyebilir/raporlayabilir, ekipten ayrılabilir, pil paylaşımını ve hedef katılımını durdurabilir, bildirim ayarlarını yönetebilirsin. Gizlilik talepleri ve raporlar: <a href="mailto:arekispiroglu@gmail.com">arekispiroglu@gmail.com</a>.</p>
+  </section>
 </body>
 </html>
